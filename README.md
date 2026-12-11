@@ -30,3 +30,15 @@
 
 ## 当前进度
 - v0.1：GRIM 算法实现 + 合成自检（合法/不可能均值）；真实 (mean,n) 配对判别力评估 = 下一步。
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 母工程 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
