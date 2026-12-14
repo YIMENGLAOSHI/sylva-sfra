@@ -1,5 +1,10 @@
 # SFRA — Statistical Forensics Reliability Audit（统计法证可靠性审计）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 38 次提交 · **审计工具族**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 **状态**：新项目立项 v0.1 · 2026-12-04 · 纯本地可复现 · 零付费 GPU
 **定位**：主论文 RIA 点名的缺口（"自动化 + 常规验证"）的**下一站**。不是再造一个造假检测器，而是用**可证伪协议**审计**已有确定性统计法证方法**到底有没有判别力、假阳性多高、能不能用。
 
