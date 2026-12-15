@@ -26,3 +26,9 @@ jobs:
         run: python -m compileall -q .
       - name: selftest
         run: python grim.py
+      # 抽取器 v2 的合成自测（确定性子集，零网络；见 EXTRACTOR_FIX_REPORT.md）。
+      - name: extractor selftest
+        run: python table_grim_v2.py --selftest
+      # NOT_VERIFIED：grimmer.py --selftest 与 f4_testability.py 自带验收判据目前不过
+      # （GRIMMER 扰动 SD 检出率未达标记、F4 零误报条件未满足），脚本自身结论即为
+      # "do not use on real data"。接入即红，故不设门禁，保持研究结论原样记录。
