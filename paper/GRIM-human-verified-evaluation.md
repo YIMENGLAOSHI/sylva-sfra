@@ -1,3 +1,19 @@
+---
+title: "A Source- and Arithmetic-Precise, Non-Discriminative (Not-Detected) Signal: A Human-Verified Assessment of the GRIM Test (with AI-Assisted Extraction and Variable Coding) in Retracted versus Non-Retracted Randomized Controlled Trials from Paper-Mill Journals"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "GRIM"
+  - "统计报告不一致"
+  - "研究诚信"
+  - "撤稿"
+  - "随机对照试验"
+  - "可证伪评估"
+  - "人工核对"
+  - "论文工厂"
+---
 # A Source- and Arithmetic-Precise, Non-Discriminative (Not-Detected) Signal: A Human-Verified Assessment of the GRIM Test (with AI-Assisted Extraction and Variable Coding) in Retracted versus Non-Retracted Randomized Controlled Trials from Paper-Mill Journals
 
 # 来源与算术精确、判别力未检出：GRIM 统计一致性检验在"论文工厂"期刊撤稿 vs 未撤稿 RCT 上的人工核对评估（提取与变量编码由 AI 辅助）
